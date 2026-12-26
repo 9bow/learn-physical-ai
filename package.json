@@ -10,16 +10,17 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/react": "^5.0.7",
-    "@astrojs/starlight": "^0.40.0",
-    "astro": "^6.4.5",
-    "katex": "^0.17.0",
-    "mermaid": "^11.15.0",
+    "@astrojs/react": "^7.1.11",
+    "@astrojs/starlight": "^0.43.4",
+    "astro": "^7.5.3",
+    "katex": "^0.19.2",
+    "mermaid": "^11.17.2",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
     "rehype-katex": "^7.0.1",
     "remark-math": "^6.0.0",
-    "sharp": "^0.34.5"
+    "sharp": "^0.35.6",
+    "@astrojs/markdown-remark": "^7.4.0"
   },
   "devDependencies": {
     "@types/node": "^25.9.3",
@@ -29,8 +30,18 @@
   "pnpm": {
     "overrides": {
       "picomatch": ">=4.0.4",
-      "smol-toml": ">=1.6.1",
-      "esbuild": ">=0.28.1"
+      "smol-toml": "^1.9.1",
+      "esbuild": ">=0.28.1",
+      "katex": "^0.19.2",
+      "postcss-selector-parser": "^6.1.6",
+      "css-what": "^8.1.0",
+      "domutils": "^4.1.2",
+      "@astrojs/mdx": "~8.1.0",
+      "css-select": "^7.0.0",
+      "dompurify": "^3.5.2",
+      "es-toolkit": "^1.53.1",
+      "parse5": "^8.1.1",
+      "sharp": "^0.35.6"
     },
     "onlyBuiltDependencies": [
       "esbuild",
